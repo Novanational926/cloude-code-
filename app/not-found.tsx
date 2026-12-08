@@ -1,0 +1,1 @@
+export default function NotFound(){return <main className="grid min-h-screen place-items-center px-6 text-center">This college chatbot is currently offline. Please contact your college administration.</main>}
